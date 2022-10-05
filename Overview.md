@@ -9,3 +9,5 @@ The pipeline was developed while undertaking my postgraduate project, and it inc
 - Generate a weighted gene-gene interaction network, modules, and hub genes.
 - Visualize the network, modules, and hub genes in Cytoscape.
 - Map identified gene cluester to g: Profiler to determine the biological functions of the modules.
+
+## Next
